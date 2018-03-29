@@ -15,6 +15,7 @@ Untuk hari ini, kita akan melakukan Setup dan mencoba mengerti struktur Unity de
   - Mudah! nah selanjutnya terserah kalian. Coba pikirkan satu hal yang bisa ditambahkan di project ini, dan coba buat itu, tanpa mengubah kode dasar!
     - *Contohnya*: Membuat moving platform, Membuat koin yang bisa diambil, Membuat trampolin dsb!
   - Kemudian itu saja dulu, masih coba-coba dulu, ini dilakukan untuk persiapan kegiatan di pertemuan selanjutnya, yang lebih... *terstruktur*
+  - dan... kalau ada yang bingung, bisa ditanyakan di grup, ok?
 
 Have Fun!
   
