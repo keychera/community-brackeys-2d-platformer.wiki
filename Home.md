@@ -1,1 +1,1 @@
-Welcome to the community-brackeys-2d-platformer wiki!
+Welcome to this wiki that is repurposed to be a log instead!
