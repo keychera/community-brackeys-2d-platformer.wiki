@@ -8,7 +8,7 @@ Untuk hari ini, kita akan melakukan Setup dan mencoba mengerti struktur Unity de
 
 ## ✏️  Add Something
 
-![the brackey's 2D platformer](https://imgur.com/a/sFD3d)
+![Brackey's 2D Platformer](https://i.imgur.com/rK8QffU.jpg")
 
   - copy `Main Scene` menjadi scene baru (Jangan ubah main scene, biar ada scene cadangan kalau mau mengulang)
   - Sebuah player mencoba bergerak dari kiri ke kanan. Tanpa mengubah kode yang sudah ada, coba tambahkan sesuatu yang akan menghalangi pergerakan player, spoiler: gunakan  salah satu `Collider2D`
