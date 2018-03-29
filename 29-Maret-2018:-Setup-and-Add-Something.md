@@ -11,8 +11,11 @@ Untuk hari ini, kita akan melakukan Setup dan mencoba mengerti struktur Unity de
 ![Brackey's 2D Platformer](https://i.imgur.com/rK8QffU.jpg")
 
   - copy `Main Scene` menjadi scene baru (Jangan ubah main scene, biar ada scene cadangan kalau mau mengulang)
-  - Sebuah player mencoba bergerak dari kiri ke kanan. Tanpa mengubah kode yang sudah ada, coba tambahkan sesuatu yang akan menghalangi pergerakan player, spoiler: gunakan  salah satu `Collider2D`
+  - Sebuah player mencoba bergerak dari kiri ke kanan. Tanpa mengubah kode yang sudah ada, coba tambahkan sesuatu yang akan menghalangi pergerakan player, spoiler: gunakan salah satu `Collider2D`
   - Mudah! nah selanjutnya terserah kalian. Coba pikirkan satu hal yang bisa ditambahkan di project ini, dan coba buat itu, tanpa mengubah kode dasar!
-    - *Contohnya*: Membuat koin yang bisa diambil, Membuat trampolin, Membuat moving platform, dsb!
+    - *Contohnya*: Membuat moving platform, Membuat koin yang bisa diambil, Membuat trampolin dsb!
+  - Kemudian itu saja dulu, masih coba-coba dulu, ini dilakukan untuk persiapan kegiatan di pertemuan selanjutnya, yang lebih... *terstruktur*
+
+Have Fun!
   
 
