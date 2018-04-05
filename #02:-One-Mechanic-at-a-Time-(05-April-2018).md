@@ -1,10 +1,8 @@
-di sesi ini, kita mencoba membuat satu mekanik di atas game platformer
+di sesi ini, kita mencoba membuat satu mekanik di atas game platformer yang berhubungan dengan **posisi Player** atau **Physics dari player** itu sendiri
 
-# 🏃  a Simple Platform Mechanic
+# What to create (pilih satu, pilih lagi jika sudah selesai)
 
-1. Buatlah sebuah mechanic yang berupa sebuah platform bergerak
-2. ...
+- 🏃 a Simple Platform Mechanic (Tanah/platform bergerak, platform jatuh kalau terinjak)
+- 🔫 a more Advanced mechanic (trampolin, portal untuk teleport, benda yang meluncurkan player ke suatu arah (semacam meriam))
+- ide apa lagi ya
 
-# 🔫  a more Advanced mechanic
-
-1....
